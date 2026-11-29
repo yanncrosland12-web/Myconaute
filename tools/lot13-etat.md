@@ -52,3 +52,25 @@ Paliers : fin maison (20 objets) → 0.9.61 avec sol fin + plinthes + lumière +
 - 27/11 19:37 UTC a_mannequin done (gen MAHcI1-sZcA, fond blanc)
 - 27/11 20:10 UTC a_rochers done (gen MAHcJF6d0G4, fond blanc)
 - 27/11 20:43 UTC a_presentoir done (gen MAHcJK8vC1E, fond blanc) — DONE ALL lot 13 (39/39)
+- 27/11 20:45 UTC palier 0.9.62 publié : Pages (commit 7dc3030), artefact 1795812195-6836, mémoire 0.9.62. Drive toujours en attente (PC hors ligne). Attente avis Yann avant boutique/guilde.
+
+## Lot 15 (28/11) — décors restants en finition lisse B
+- Yann : « fait ce qui te semble le mieux » → 38 décors intérieurs ajoutés à lot13/queue.json (lot:15, champ kind : wall/hang/rug/floor). Même cycle 30 min. Forêt/grotte (15 sprites extérieurs) : plus tard, après un essai.
+- Prompt selon kind : wall = accroché au mur, pas de sol, bord arrière plat ; hang = suspendu ; rug = à plat au sol, vu en iso ; floor = posé, trait de contact.
+- Paliers : 0.9.63 après les 15 décors maison (captures maison, avis Yann), 0.9.64 après cuisine+labo+salle d armes (23).
+- 28/11 15:12 UTC h_tableau_aldric done (gen MAHcN9BsC68, fond blanc) — vérifié en jeu : le tableau est bien incliné sur le mur (audit/sp/wall63.js)
+- 28/11 15:47 UTC h_tableau_amanite done (gen MAHcN89UQlI, fond blanc)
+- 28/11 16:20 UTC h_tableau_carte done (gen MAHcOD0pGzA, fond blanc)
+- 28/11 16:53 UTC h_tableau_epees done (gen MAHcOP37u4k, fond blanc)
+- 28/11 17:27 UTC h_tableau_horloge done (gen MAHcOX74MIc, fond blanc, fond de balancier plein)
+- 28/11 18:00 UTC h_tableau_trophee done (gen MAHcOR05yEs, fond blanc)
+- 28/11 18:34 UTC h_fenetre_grande done (gen MAHcOutGfKA, fond blanc, ciel bleu plein)
+- 28/11 19:08 UTC h_fenetre_hublot done (gen MAHcO7r8lLE, fond blanc, ciel de nuit)
+- 28/11 19:10 UTC PAUSE demandée par Yann (« on stop pour le moment »). Reprise : prochain = h_fenetre_vitrail (8/38 faits). Relancer le cycle lot 15 (même prompt send_later).
+- 29/11 reprise sur Sonnet 5.5. h_fenetre_vitrail done (gen MAHcP2yTMHo, fond blanc) — 9/38
+- 29/11 00:40 UTC h_lumiere_lustre done (gen MAHcQBifgGY, fond blanc, WHOLES (400,0.2) pour vider les trous entre chaînes; 2 points blancs dans les maillons) — 10/38
+- 29/11 01:14 UTC h_compagnon_chauve done (gen MAHcQTycWaQ, fond blanc, aucun trou) — 11/38
+- 29/11 01:47 UTC h_tapis_champi done (gen MAHcQfERvds, fond blanc, aucun trou) — 12/38
+- 29/11 02:20 UTC h_tapis_etoile done (gen MAHcQitG0XE, fond blanc, aucun trou) — 13/38
+- 29/11 02:53 UTC h_tapis_rouge done (gen MAHcQkFZq7w, fond blanc, aucun trou) — 14/38
+- 29/11 03:30 UTC h_tapis_tresse done (gen MAHcQ84SAwc) — 15/38, maison terminée → build 0.9.63

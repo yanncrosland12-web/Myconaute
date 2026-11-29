@@ -270,5 +270,324 @@
   "status": "done",
   "style": "C",
   "gen": "MAHcJK8vC1E"
+ },
+ {
+  "key": "h_tableau_aldric",
+  "desc": "the framed portrait painting",
+  "status": "done",
+  "style": "B",
+  "kind": "wall",
+  "lot": 15,
+  "gen": "MAHcN9BsC68"
+ },
+ {
+  "key": "h_tableau_amanite",
+  "desc": "the framed amanita mushroom painting",
+  "status": "done",
+  "style": "B",
+  "kind": "wall",
+  "lot": 15,
+  "gen": "MAHcN89UQlI"
+ },
+ {
+  "key": "h_tableau_carte",
+  "desc": "the framed map",
+  "status": "done",
+  "style": "B",
+  "kind": "wall",
+  "lot": 15,
+  "gen": "MAHcOD0pGzA"
+ },
+ {
+  "key": "h_tableau_epees",
+  "desc": "the crossed swords wall plaque",
+  "status": "done",
+  "style": "B",
+  "kind": "wall",
+  "lot": 15,
+  "gen": "MAHcOP37u4k"
+ },
+ {
+  "key": "h_tableau_horloge",
+  "desc": "the wall clock",
+  "status": "done",
+  "style": "B",
+  "kind": "wall",
+  "lot": 15,
+  "gen": "MAHcOX74MIc"
+ },
+ {
+  "key": "h_tableau_trophee",
+  "desc": "the wall trophy",
+  "status": "done",
+  "style": "B",
+  "kind": "wall",
+  "lot": 15,
+  "gen": "MAHcOR05yEs"
+ },
+ {
+  "key": "h_fenetre_grande",
+  "desc": "the large window",
+  "status": "done",
+  "style": "B",
+  "kind": "wall",
+  "lot": 15,
+  "gen": "MAHcOutGfKA"
+ },
+ {
+  "key": "h_fenetre_hublot",
+  "desc": "the round porthole window",
+  "status": "done",
+  "style": "B",
+  "kind": "wall",
+  "lot": 15,
+  "gen": "MAHcO7r8lLE"
+ },
+ {
+  "key": "h_fenetre_vitrail",
+  "desc": "the stained glass window",
+  "status": "done",
+  "style": "B",
+  "kind": "wall",
+  "lot": 15,
+  "gen": "MAHcP2yTMHo"
+ },
+ {
+  "key": "h_lumiere_lustre",
+  "desc": "the hanging chandelier",
+  "status": "done",
+  "style": "B",
+  "kind": "hang",
+  "lot": 15,
+  "gen": "MAHcQBifgGY"
+ },
+ {
+  "key": "h_compagnon_chauve",
+  "desc": "the bat companion",
+  "status": "done",
+  "style": "B",
+  "kind": "hang",
+  "lot": 15,
+  "gen": "MAHcQTycWaQ"
+ },
+ {
+  "key": "h_tapis_champi",
+  "desc": "the mushroom rug",
+  "status": "done",
+  "style": "B",
+  "kind": "rug",
+  "lot": 15,
+  "gen": "MAHcQfERvds"
+ },
+ {
+  "key": "h_tapis_etoile",
+  "desc": "the star rug",
+  "status": "done",
+  "style": "B",
+  "kind": "rug",
+  "lot": 15,
+  "gen": "MAHcQitG0XE"
+ },
+ {
+  "key": "h_tapis_rouge",
+  "desc": "the red rug",
+  "status": "done",
+  "style": "B",
+  "kind": "rug",
+  "lot": 15,
+  "gen": "MAHcQkFZq7w"
+ },
+ {
+  "key": "h_tapis_tresse",
+  "desc": "the braided rug",
+  "status": "done",
+  "style": "B",
+  "kind": "rug",
+  "lot": 15,
+  "gen": "MAHcQ84SAwc"
+ },
+ {
+  "key": "k_marmite_fonte",
+  "desc": "the cast iron pot",
+  "status": "todo",
+  "style": "C",
+  "kind": "floor",
+  "lot": 15
+ },
+ {
+  "key": "k_marmite_cuivre",
+  "desc": "the copper pot",
+  "status": "todo",
+  "style": "C",
+  "kind": "floor",
+  "lot": 15
+ },
+ {
+  "key": "k_marmite_chaudron",
+  "desc": "the black cauldron pot",
+  "status": "todo",
+  "style": "C",
+  "kind": "floor",
+  "lot": 15
+ },
+ {
+  "key": "k_marmite_or",
+  "desc": "the golden pot",
+  "status": "todo",
+  "style": "C",
+  "kind": "floor",
+  "lot": 15
+ },
+ {
+  "key": "k_etagere_planche",
+  "desc": "the plank wall shelf",
+  "status": "todo",
+  "style": "C",
+  "kind": "wall",
+  "lot": 15
+ },
+ {
+  "key": "k_etagere_bocaux",
+  "desc": "the jar wall shelf",
+  "status": "todo",
+  "style": "C",
+  "kind": "wall",
+  "lot": 15
+ },
+ {
+  "key": "k_etagere_epices",
+  "desc": "the spice wall shelf",
+  "status": "todo",
+  "style": "C",
+  "kind": "wall",
+  "lot": 15
+ },
+ {
+  "key": "k_etagere_fromages",
+  "desc": "the cheese wall shelf",
+  "status": "todo",
+  "style": "C",
+  "kind": "wall",
+  "lot": 15
+ },
+ {
+  "key": "k_etagere_grimoires",
+  "desc": "the recipe book wall shelf",
+  "status": "todo",
+  "style": "C",
+  "kind": "wall",
+  "lot": 15
+ },
+ {
+  "key": "k_deco_ail",
+  "desc": "the garlic braid",
+  "status": "todo",
+  "style": "C",
+  "kind": "wall",
+  "lot": 15
+ },
+ {
+  "key": "k_deco_casseroles",
+  "desc": "the hanging saucepans",
+  "status": "todo",
+  "style": "C",
+  "kind": "wall",
+  "lot": 15
+ },
+ {
+  "key": "k_deco_chapelet",
+  "desc": "the dried mushroom string",
+  "status": "todo",
+  "style": "C",
+  "kind": "wall",
+  "lot": 15
+ },
+ {
+  "key": "k_deco_herbes",
+  "desc": "the hanging herb bundles",
+  "status": "todo",
+  "style": "C",
+  "kind": "wall",
+  "lot": 15
+ },
+ {
+  "key": "k_deco_lanternes",
+  "desc": "the hanging lanterns",
+  "status": "todo",
+  "style": "C",
+  "kind": "wall",
+  "lot": 15
+ },
+ {
+  "key": "k_fenetre",
+  "desc": "the kitchen window",
+  "status": "todo",
+  "style": "C",
+  "kind": "wall",
+  "lot": 15
+ },
+ {
+  "key": "k_tapis",
+  "desc": "the kitchen rug",
+  "status": "todo",
+  "style": "C",
+  "kind": "rug",
+  "lot": 15
+ },
+ {
+  "key": "l_carte",
+  "desc": "the alchemy chart",
+  "status": "todo",
+  "style": "C",
+  "kind": "wall",
+  "lot": 15
+ },
+ {
+  "key": "l_hublot",
+  "desc": "the round night window",
+  "status": "todo",
+  "style": "C",
+  "kind": "wall",
+  "lot": 15
+ },
+ {
+  "key": "l_lierre",
+  "desc": "the ivy",
+  "status": "todo",
+  "style": "C",
+  "kind": "wall",
+  "lot": 15
+ },
+ {
+  "key": "a_banniere_rouge",
+  "desc": "the red banner",
+  "status": "todo",
+  "style": "C",
+  "kind": "wall",
+  "lot": 15
+ },
+ {
+  "key": "a_banniere_bleue",
+  "desc": "the blue banner",
+  "status": "todo",
+  "style": "C",
+  "kind": "wall",
+  "lot": 15
+ },
+ {
+  "key": "a_cible",
+  "desc": "the archery target",
+  "status": "todo",
+  "style": "C",
+  "kind": "wall",
+  "lot": 15
+ },
+ {
+  "key": "a_ratelier",
+  "desc": "the weapon rack",
+  "status": "todo",
+  "style": "C",
+  "kind": "wall",
+  "lot": 15
  }
 ]
