@@ -409,42 +409,47 @@
  {
   "key": "k_marmite_fonte",
   "desc": "the cast iron pot",
-  "status": "todo",
+  "status": "done",
   "style": "C",
   "kind": "floor",
-  "lot": 15
+  "lot": 15,
+  "gen": "MAHcQxQXJ4c"
  },
  {
   "key": "k_marmite_cuivre",
   "desc": "the copper pot",
-  "status": "todo",
+  "status": "done",
   "style": "C",
   "kind": "floor",
-  "lot": 15
+  "lot": 15,
+  "gen": "MAHcRJ87_mk"
  },
  {
   "key": "k_marmite_chaudron",
   "desc": "the black cauldron pot",
-  "status": "todo",
+  "status": "done",
   "style": "C",
   "kind": "floor",
-  "lot": 15
+  "lot": 15,
+  "gen": "MAHcROGpYjk"
  },
  {
   "key": "k_marmite_or",
   "desc": "the golden pot",
-  "status": "todo",
+  "status": "done",
   "style": "C",
   "kind": "floor",
-  "lot": 15
+  "lot": 15,
+  "gen": "MAHcRe0ipzQ"
  },
  {
   "key": "k_etagere_planche",
   "desc": "the plank wall shelf",
-  "status": "todo",
+  "status": "done",
   "style": "C",
   "kind": "wall",
-  "lot": 15
+  "lot": 15,
+  "gen": "MAHcRh_L-68"
  },
  {
   "key": "k_etagere_bocaux",

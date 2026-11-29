@@ -409,185 +409,208 @@
  {
   "key": "k_marmite_fonte",
   "desc": "the cast iron pot",
-  "status": "todo",
+  "status": "done",
   "style": "C",
   "kind": "floor",
-  "lot": 15
+  "lot": 15,
+  "gen": "MAHcQxQXJ4c"
  },
  {
   "key": "k_marmite_cuivre",
   "desc": "the copper pot",
-  "status": "todo",
+  "status": "done",
   "style": "C",
   "kind": "floor",
-  "lot": 15
+  "lot": 15,
+  "gen": "MAHcRJ87_mk"
  },
  {
   "key": "k_marmite_chaudron",
   "desc": "the black cauldron pot",
-  "status": "todo",
+  "status": "done",
   "style": "C",
   "kind": "floor",
-  "lot": 15
+  "lot": 15,
+  "gen": "MAHcROGpYjk"
  },
  {
   "key": "k_marmite_or",
   "desc": "the golden pot",
-  "status": "todo",
+  "status": "done",
   "style": "C",
   "kind": "floor",
-  "lot": 15
+  "lot": 15,
+  "gen": "MAHcRe0ipzQ"
  },
  {
   "key": "k_etagere_planche",
   "desc": "the plank wall shelf",
-  "status": "todo",
+  "status": "done",
   "style": "C",
   "kind": "wall",
-  "lot": 15
+  "lot": 15,
+  "gen": "MAHcRh_L-68"
  },
  {
   "key": "k_etagere_bocaux",
   "desc": "the jar wall shelf",
-  "status": "todo",
+  "status": "done",
   "style": "C",
   "kind": "wall",
-  "lot": 15
+  "lot": 15,
+  "gen": "MAHcRnyanLg"
  },
  {
   "key": "k_etagere_epices",
   "desc": "the spice wall shelf",
-  "status": "todo",
+  "status": "done",
   "style": "C",
   "kind": "wall",
-  "lot": 15
+  "lot": 15,
+  "gen": "MAHcR6TUk9Q"
  },
  {
   "key": "k_etagere_fromages",
   "desc": "the cheese wall shelf",
-  "status": "todo",
+  "status": "done",
   "style": "C",
   "kind": "wall",
-  "lot": 15
+  "lot": 15,
+  "gen": "MAHcRxgD7vQ"
  },
  {
   "key": "k_etagere_grimoires",
   "desc": "the recipe book wall shelf",
-  "status": "todo",
+  "status": "done",
   "style": "C",
   "kind": "wall",
-  "lot": 15
+  "lot": 15,
+  "gen": "MAHcSOVP2ys"
  },
  {
   "key": "k_deco_ail",
   "desc": "the garlic braid",
-  "status": "todo",
+  "status": "done",
   "style": "C",
   "kind": "wall",
-  "lot": 15
+  "lot": 15,
+  "gen": "MAHcSOWgyLQ"
  },
  {
   "key": "k_deco_casseroles",
   "desc": "the hanging saucepans",
-  "status": "todo",
+  "status": "done",
   "style": "C",
   "kind": "wall",
-  "lot": 15
+  "lot": 15,
+  "gen": "MAHcScgICE8"
  },
  {
   "key": "k_deco_chapelet",
   "desc": "the dried mushroom string",
-  "status": "todo",
+  "status": "done",
   "style": "C",
   "kind": "wall",
-  "lot": 15
+  "lot": 15,
+  "gen": "MAHcSaOAriU"
  },
  {
   "key": "k_deco_herbes",
   "desc": "the hanging herb bundles",
-  "status": "todo",
+  "status": "done",
   "style": "C",
   "kind": "wall",
-  "lot": 15
+  "lot": 15,
+  "gen": "MAHcStiAi8Y"
  },
  {
   "key": "k_deco_lanternes",
   "desc": "the hanging lanterns",
-  "status": "todo",
+  "status": "done",
   "style": "C",
   "kind": "wall",
-  "lot": 15
+  "lot": 15,
+  "gen": "MAHcSpMG_Eo"
  },
  {
   "key": "k_fenetre",
   "desc": "the kitchen window",
-  "status": "todo",
+  "status": "done",
   "style": "C",
   "kind": "wall",
-  "lot": 15
+  "lot": 15,
+  "gen": "MAHcS-HzvK0"
  },
  {
   "key": "k_tapis",
   "desc": "the kitchen rug",
-  "status": "todo",
+  "status": "done",
   "style": "C",
   "kind": "rug",
-  "lot": 15
+  "lot": 15,
+  "gen": "MAHcTNiK2T0"
  },
  {
   "key": "l_carte",
   "desc": "the alchemy chart",
-  "status": "todo",
+  "status": "done",
   "style": "C",
   "kind": "wall",
-  "lot": 15
+  "lot": 15,
+  "gen": "MAHcTMgdVuM"
  },
  {
   "key": "l_hublot",
   "desc": "the round night window",
-  "status": "todo",
+  "status": "done",
   "style": "C",
   "kind": "wall",
-  "lot": 15
+  "lot": 15,
+  "gen": "MAHcTfv5J6M"
  },
  {
   "key": "l_lierre",
   "desc": "the ivy",
-  "status": "todo",
+  "status": "done",
   "style": "C",
   "kind": "wall",
-  "lot": 15
+  "lot": 15,
+  "gen": "MAHcTdPVbxE"
  },
  {
   "key": "a_banniere_rouge",
   "desc": "the red banner",
-  "status": "todo",
+  "status": "done",
   "style": "C",
   "kind": "wall",
-  "lot": 15
+  "lot": 15,
+  "gen": "MAHcTv7XrWc"
  },
  {
   "key": "a_banniere_bleue",
   "desc": "the blue banner",
-  "status": "todo",
+  "status": "done",
   "style": "C",
   "kind": "wall",
-  "lot": 15
+  "lot": 15,
+  "gen": "MAHcTrJPg3c"
  },
  {
   "key": "a_cible",
   "desc": "the archery target",
-  "status": "todo",
+  "status": "done",
   "style": "C",
   "kind": "wall",
-  "lot": 15
+  "lot": 15,
+  "gen": "MAHcTw3bHAg"
  },
  {
   "key": "a_ratelier",
   "desc": "the weapon rack",
-  "status": "todo",
+  "status": "done",
   "style": "C",
   "kind": "wall",
-  "lot": 15
+  "lot": 15,
+  "gen": "MAHcT5fs8YU"
  }
 ]

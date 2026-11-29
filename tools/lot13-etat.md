@@ -74,3 +74,27 @@ Paliers : fin maison (20 objets) → 0.9.61 avec sol fin + plinthes + lumière +
 - 29/11 02:20 UTC h_tapis_etoile done (gen MAHcQitG0XE, fond blanc, aucun trou) — 13/38
 - 29/11 02:53 UTC h_tapis_rouge done (gen MAHcQkFZq7w, fond blanc, aucun trou) — 14/38
 - 29/11 03:30 UTC h_tapis_tresse done (gen MAHcQ84SAwc) — 15/38, maison terminée → build 0.9.63
+- 29/11 03:20 UTC 0.9.63 publiée (Pages 1ed2357, artifact 1795922172-080a, mémoire 0.9.63). Prochain : k_marmite_fonte (style C)
+- 29/11 04:00 UTC k_marmite_fonte done (gen MAHcQxQXJ4c, fond blanc) — 16/38
+- 29/11 04:33 UTC k_marmite_cuivre done (gen MAHcRJ87_mk, fond blanc) — 17/38
+- 29/11 05:07 UTC k_marmite_chaudron done (gen MAHcROGpYjk, fond blanc) — 18/38
+- 29/11 05:40 UTC k_marmite_or done (gen MAHcRe0ipzQ, WHOLES (100,0.1) pour trous des anses) — 19/38
+29/11 06:02 UTC k_etagere_planche done (gen MAHcRh_L-68) — 20/38
+29/11 06:35 UTC k_etagere_bocaux done (gen MAHcRnyanLg, aucun trou) — 21/38
+29/11 07:08 UTC k_etagere_epices done (gen MAHcR6TUk9Q, aucun trou) — 22/38
+29/11 07:41 UTC k_etagere_fromages done (gen MAHcRxgD7vQ, aucun trou) — 23/38
+29/11 08:14 UTC k_etagere_grimoires done (gen MAHcSOVP2ys, aucun trou) — 24/38
+29/11 08:47 UTC k_deco_ail done (gen MAHcSOWgyLQ, WHOLES (1,0.0) pour points blancs) — 25/38
+29/11 09:20 UTC k_deco_casseroles done (gen MAHcScgICE8, WHOLES (100,0.1) trou entre casseroles) — 26/38
+29/11 09:53 UTC k_deco_chapelet done (gen MAHcSaOAriU, aucun trou) — 27/38
+29/11 10:26 UTC k_deco_herbes done (gen MAHcStiAi8Y, WHOLES (100,0.0) triangle corde/barre) — 28/38
+29/11 10:59 UTC k_deco_lanternes done (gen MAHcSpMG_Eo, WHOLES (1,0.0) maillons des chaînes) — 29/38
+29/11 11:31 UTC k_fenetre done (gen MAHcS-HzvK0, aucun trou) — 30/38
+29/11 12:04 UTC k_tapis done (gen MAHcTNiK2T0, aucun trou) — 31/38, cuisine terminée
+29/11 12:37 UTC l_carte done (gen MAHcTMgdVuM, aucun trou) — 32/38
+29/11 13:11 UTC l_hublot done (gen MAHcTfv5J6M, aucun trou) — 33/38
+29/11 13:44 UTC l_lierre done (gen MAHcTdPVbxE, petit 38x40, 8 pixels clairs résiduels au sommet, acceptés) — 34/38
+29/11 14:17 UTC a_banniere_rouge done (gen MAHcTv7XrWc, aucun trou) — 35/38
+29/11 14:51 UTC a_banniere_bleue done (gen MAHcTrJPg3c, aucun trou) — 36/38
+29/11 15:24 UTC a_cible done (gen MAHcTw3bHAg, aucun trou) — 37/38
+29/11 15:57 UTC a_ratelier done (gen MAHcT5fs8YU, aucun trou) — 38/38 LOT 15 TERMINÉ → build 0.9.64

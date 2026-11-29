@@ -18,7 +18,7 @@ for k in _a:
     HOLES={'h_meuble_etabli':800,'h_lumiere_bougie':800,'h_lit_baldaquin':800,'h_lit_hamac':800,'h_lumiere_lanterne':800,'h_meuble_armure':800,'h_compagnon_hibou':800}
     CLIPBOT={'h_meuble_armure':0.885}
     if k in CLIPBOT: ImageDraw.Draw(im).rectangle((0,int(im.height*CLIPBOT[k]),im.width,im.height),fill=(0,0,0))
-    WHOLES={'l_etabli':(300,0.55),'h_lumiere_lustre':(400,0.2)}   # (taille mini, zone : sous y=frac)   # fond blanc : trous fermés (entre ficelles, etc.) à vider si blanc pur et assez grands
+    WHOLES={'l_etabli':(300,0.55),'h_lumiere_lustre':(400,0.2),'k_marmite_or':(100,0.1),'k_deco_ail':(1,0.0),'k_deco_casseroles':(100,0.1),'k_deco_herbes':(100,0.0),'k_deco_lanternes':(1,0.0)}   # (taille mini, zone : sous y=frac)   # fond blanc : trous fermés (entre ficelles, etc.) à vider si blanc pur et assez grands
     if white and k in WHOLES:
         from scipy import ndimage
         t0=np.array(im).astype(int); wh=(t0.min(2)>228)&((t0.max(2)-t0.min(2))<14)&~bgm
