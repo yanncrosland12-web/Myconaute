@@ -1,0 +1,163 @@
+[
+ {
+  "key": "s_comptoir",
+  "desc": "the wooden shop counter",
+  "status": "done",
+  "style": "B",
+  "gen": "MAHcYF9eCz8"
+ },
+ {
+  "key": "g_bureau",
+  "desc": "the guild clerk's wooden desk",
+  "status": "done",
+  "style": "C",
+  "gen": "MAHcYBaiS-Q"
+ },
+ {
+  "key": "s_caisse",
+  "desc": "the shop cash register",
+  "status": "done",
+  "style": "B",
+  "gen": "MAHcYXr1_UI"
+ },
+ {
+  "key": "g_comptoir",
+  "desc": "the guild reception counter",
+  "status": "done",
+  "style": "C",
+  "gen": "MAHcYeVNzjY"
+ },
+ {
+  "key": "g_tonneau",
+  "desc": "a wooden barrel",
+  "status": "done",
+  "style": "C",
+  "gen": "MAHcYgDtqo4"
+ },
+ {
+  "key": "s_tapis",
+  "desc": "the doormat rug",
+  "status": "done",
+  "style": "B",
+  "gen": "MAHcY0WhT4I"
+ },
+ {
+  "key": "s_trappe",
+  "desc": "the floor trapdoor",
+  "status": "done",
+  "style": "B",
+  "gen": "MAHcYyaocAE"
+ },
+ {
+  "key": "s_porte_maison",
+  "desc": "the house door",
+  "status": "done",
+  "style": "B",
+  "gen": "MAHcZC_iGG0"
+ },
+ {
+  "key": "s_ardoise",
+  "desc": "the price chalkboard on a stand",
+  "status": "done",
+  "style": "B",
+  "gen": "MAHcZME_CgU"
+ },
+ {
+  "key": "s_bocaux",
+  "desc": "the shelves of glass jars",
+  "status": "done",
+  "style": "B",
+  "gen": "MAHcZRrwNbQ"
+ },
+ {
+  "key": "s_ratelier",
+  "desc": "the weapon rack",
+  "status": "done",
+  "style": "B",
+  "gen": "MAHcZQJqwNQ"
+ },
+ {
+  "key": "s_enseigne",
+  "desc": "the hanging shop sign",
+  "status": "done",
+  "style": "B",
+  "gen": "MAHcZog_Pms"
+ },
+ {
+  "key": "s_fenetre",
+  "desc": "the window",
+  "status": "done",
+  "style": "B",
+  "gen": "MAHcZyWGJdQ"
+ },
+ {
+  "key": "s_porte_cuisine",
+  "desc": "the kitchen door",
+  "status": "done",
+  "style": "B",
+  "gen": "MAHcZ5Swrnk"
+ },
+ {
+  "key": "s_pancarte_foret",
+  "desc": "the forest direction signpost",
+  "status": "done",
+  "style": "B",
+  "gen": "MAHcaKxJLiY"
+ },
+ {
+  "key": "s_pancarte_armes",
+  "desc": "the weapons signpost",
+  "status": "done",
+  "style": "B",
+  "gen": "MAHcaAeXP8E"
+ },
+ {
+  "key": "s_pancarte_guilde",
+  "desc": "the guild signpost",
+  "status": "done",
+  "style": "B",
+  "gen": "MAHcacBkL-M"
+ },
+ {
+  "key": "g_porte",
+  "desc": "the guild door",
+  "status": "done",
+  "style": "C",
+  "gen": "MAHcaeCmZEw"
+ },
+ {
+  "key": "g_tableau",
+  "desc": "the contracts notice board",
+  "status": "done",
+  "style": "C",
+  "gen": "MAHcau8t3QA"
+ },
+ {
+  "key": "g_biblio",
+  "desc": "the tall bookcase",
+  "status": "done",
+  "style": "C",
+  "gen": "MAHcalNau9g"
+ },
+ {
+  "key": "g_banniere",
+  "desc": "the hanging banner",
+  "status": "done",
+  "style": "C",
+  "gen": "MAHcawzZEf4"
+ },
+ {
+  "key": "g_embleme",
+  "desc": "the guild emblem plaque",
+  "status": "done",
+  "style": "C",
+  "gen": "MAHca1ttMaY"
+ },
+ {
+  "key": "g_cheminee",
+  "desc": "the stone fireplace",
+  "status": "done",
+  "style": "C",
+  "gen": "MAHcbM85Vj4"
+ }
+]

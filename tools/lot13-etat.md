@@ -114,3 +114,27 @@ g_stal done (gen MAHcVgNOCFo, 5 px clairs, 68x134) — lot 16 : 12/15
 g_stairs done (gen MAHcVx5bd1g, 2 px clairs, 66x77, aperçu OK) — lot 16 : 13/15
 g_vein done (gen MAHcVzK3JEo, 6 px clairs, 81x101, aperçu OK) — lot 16 : 14/15
 g_exit done (gen MAHcWJ-5js8, 203x264, héroïne + trou blanc retirés via cut13) — lot 16 : 15/15
+## Lot 17 (30/11) — boutique+guilde : meubles FURNPX (lot9/px.json) regénérés en sprites Canva lissés. Pipeline : lot17/next.py, mkref.py, cut17.py (raw/lot17_<key>.png), lot17/smooth.json -> window.SMOOTHFURN (furn.js). 
+s_comptoir done (gen MAHcYF9eCz8, 319x240 boîte, test 0.9.67 OK en jeu) — lot 17 : 1/23
+g_bureau done (gen MAHcYBaiS-Q, traits fins sous pieds) — lot 17 : 2/23
+s_caisse done (gen MAHcYXr1_UI) — lot 17 : 3/23 (à vérifier en jeu : texte CROS vectoriel et champi dessus)
+g_comptoir done (gen MAHcYeVNzjY) — lot 17 : 4/23
+g_tonneau done (gen MAHcYgDtqo4) — lot 17 : 5/23
+s_tapis done (gen MAHcY0WhT4I, franges gardées via dilatation dans cut17) — lot 17 : 6/23
+s_trappe done (gen MAHcYyaocAE) — lot 17 : 7/23
+s_porte_maison done (gen MAHcZC_iGG0) — lot 17 : 8/23
+s_ardoise done (gen MAHcZME_CgU) — lot 17 : 9/23
+s_bocaux done (gen MAHcZRrwNbQ) — lot 17 : 10/23 (petits trous transparents dans le verre des bocaux, à regarder en jeu)
+s_ratelier done (gen MAHcZQJqwNQ) — lot 17 : 11/23
+s_enseigne done (gen MAHcZog_Pms) — lot 17 : 12/23
+s_fenetre done (gen MAHcZyWGJdQ) — lot 17 : 13/23
+s_porte_cuisine done (gen MAHcZ5Swrnk) — lot 17 : 14/23
+s_pancarte_foret done (gen MAHcaKxJLiY) — lot 17 : 15/23
+s_pancarte_armes done (gen MAHcaAeXP8E) — lot 17 : 16/23
+s_pancarte_guilde done (gen MAHcacBkL-M) — lot 17 : 17/23
+g_porte done (gen MAHcaeCmZEw) — lot 17 : 18/23
+g_tableau done (gen MAHcau8t3QA) — lot 17 : 19/23
+g_biblio done (gen MAHcalNau9g) — lot 17 : 20/23
+g_banniere done (gen MAHcawzZEf4) — lot 17 : 21/23
+g_embleme done (gen MAHca1ttMaY) — lot 17 : 22/23
+g_cheminee done (gen MAHcbM85Vj4) — lot 17 : 23/23 terminé
