@@ -612,5 +612,140 @@
   "kind": "wall",
   "lot": 15,
   "gen": "MAHcT5fs8YU"
+ },
+ {
+  "key": "oak",
+  "desc": "an oak tree",
+  "status": "done",
+  "style": "B",
+  "kind": "floor",
+  "lot": 16,
+  "gen": "MAHcUFuVNQ8"
+ },
+ {
+  "key": "pine",
+  "desc": "a pine tree",
+  "status": "done",
+  "style": "B",
+  "kind": "floor",
+  "lot": 16,
+  "gen": "MAHcUbytp-M"
+ },
+ {
+  "key": "birch",
+  "desc": "a birch tree",
+  "status": "done",
+  "style": "B",
+  "kind": "floor",
+  "lot": 16,
+  "gen": "MAHcUaVu1R4"
+ },
+ {
+  "key": "willow",
+  "desc": "a weeping willow tree",
+  "status": "done",
+  "style": "B",
+  "kind": "floor",
+  "lot": 16,
+  "gen": "MAHcUk4-als"
+ },
+ {
+  "key": "dead",
+  "desc": "a dead bare tree",
+  "status": "done",
+  "style": "B",
+  "kind": "floor",
+  "lot": 16,
+  "gen": "MAHcUskgHHY"
+ },
+ {
+  "key": "crystal",
+  "desc": "a crystal tree with glowing crystals",
+  "status": "done",
+  "style": "B",
+  "kind": "floor",
+  "lot": 16,
+  "gen": "MAHcU2XIs7Q"
+ },
+ {
+  "key": "f_rock",
+  "desc": "a small forest rock",
+  "status": "done",
+  "style": "B",
+  "kind": "floor",
+  "lot": 16,
+  "gen": "MAHcUxveV9s"
+ },
+ {
+  "key": "f_bush",
+  "desc": "a bush",
+  "status": "done",
+  "style": "B",
+  "kind": "floor",
+  "lot": 16,
+  "gen": "MAHcVKhVKZ8"
+ },
+ {
+  "key": "f_log",
+  "desc": "a fallen log",
+  "status": "done",
+  "style": "B",
+  "kind": "floor",
+  "lot": 16,
+  "gen": "MAHcVO6aHxo"
+ },
+ {
+  "key": "f_grotte",
+  "desc": "the cave entrance in a rock mound",
+  "status": "done",
+  "style": "B",
+  "kind": "floor",
+  "lot": 16,
+  "gen": "MAHcVR5ZsQg"
+ },
+ {
+  "key": "g_rock",
+  "desc": "a cave rock",
+  "status": "done",
+  "style": "C",
+  "kind": "floor",
+  "lot": 16,
+  "gen": "MAHcVg210W0"
+ },
+ {
+  "key": "g_stal",
+  "desc": "a stalagmite",
+  "status": "done",
+  "style": "C",
+  "kind": "floor",
+  "lot": 16,
+  "gen": "MAHcVgNOCFo"
+ },
+ {
+  "key": "g_stairs",
+  "desc": "the stone stairs going down",
+  "status": "done",
+  "style": "C",
+  "kind": "floor",
+  "lot": 16,
+  "gen": "MAHcVx5bd1g"
+ },
+ {
+  "key": "g_vein",
+  "desc": "a mineral vein deposit",
+  "status": "done",
+  "style": "C",
+  "kind": "floor",
+  "lot": 16,
+  "gen": "MAHcVzK3JEo"
+ },
+ {
+  "key": "g_exit",
+  "desc": "the cave exit archway",
+  "status": "done",
+  "style": "C",
+  "kind": "floor",
+  "lot": 16,
+  "gen": "MAHcWJ-5js8"
  }
 ]

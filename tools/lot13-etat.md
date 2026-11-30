@@ -98,3 +98,19 @@ Paliers : fin maison (20 objets) → 0.9.61 avec sol fin + plinthes + lumière +
 29/11 14:51 UTC a_banniere_bleue done (gen MAHcTrJPg3c, aucun trou) — 36/38
 29/11 15:24 UTC a_cible done (gen MAHcTw3bHAg, aucun trou) — 37/38
 29/11 15:57 UTC a_ratelier done (gen MAHcT5fs8YU, aucun trou) — 38/38 LOT 15 TERMINÉ → build 0.9.64
+## Lot 16 (29/11) — décors extérieurs forêt/grotte (15), « on fait tout » (Yann). Même cycle 30 min ; essai : oak d'abord, vérifier en jeu avant de continuer. Ensuite boutique/guilde (vecteur → sprites).
+29/11 16:33 UTC oak done (gen MAHcUFuVNQ8, aucun trou, 185x229) — essai en jeu OK (forêt, échelle bonne, audit/sp/forest65.js) — lot 16 : 1/15
+29/11 17:06 UTC pine done (gen MAHcUbytp-M) — lot 16 : 2/15
+29/11 17:39 UTC birch done (gen MAHcUaVu1R4, tronc crème conservé) — lot 16 : 3/15
+29/11 18:12 UTC willow done (gen MAHcUk4-als, WHOLES willow (1,0.0) pour taches blanches entre lianes) — lot 16 : 4/15
+29/11 18:45 UTC dead done (gen MAHcUskgHHY, WHOLES dead (1,0.0)) — lot 16 : 5/15
+29/11 19:18 UTC crystal done (gen MAHcU2XIs7Q, aucun trou) — lot 16 : 6/15
+29/11 19:51 UTC f_rock done (gen MAHcUxveV9s, aucun trou, 71x59) — lot 16 : 7/15
+29/11 20:24 UTC f_bush done (gen MAHcVKhVKZ8, aucun trou, 100x81) — lot 16 : 8/15
+f_log done (gen MAHcVO6aHxo, aucun trou, 91x57) — lot 16 : 9/15
+f_grotte done (gen MAHcVR5ZsQg, 1 px blanc, 193x172) — lot 16 : 10/15
+g_rock done (gen MAHcVg210W0, 1 px blanc, 98x108) — lot 16 : 11/15
+g_stal done (gen MAHcVgNOCFo, 5 px clairs, 68x134) — lot 16 : 12/15
+g_stairs done (gen MAHcVx5bd1g, 2 px clairs, 66x77, aperçu OK) — lot 16 : 13/15
+g_vein done (gen MAHcVzK3JEo, 6 px clairs, 81x101, aperçu OK) — lot 16 : 14/15
+g_exit done (gen MAHcWJ-5js8, 203x264, héroïne + trou blanc retirés via cut13) — lot 16 : 15/15
