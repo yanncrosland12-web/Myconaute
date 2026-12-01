@@ -4,7 +4,8 @@
   "desc": "the wooden shop counter",
   "status": "done",
   "style": "B",
-  "gen": "MAHcYF9eCz8"
+  "gen": "MAHceMGRhxI",
+  "note": "v2 long comptoir + balance/pièces recollées (addprops.py)"
  },
  {
   "key": "g_bureau",
@@ -15,10 +16,10 @@
  },
  {
   "key": "s_caisse",
-  "desc": "the shop cash register",
+  "desc": "the wooden wholesale crate (caisse de gros)",
   "status": "done",
   "style": "B",
-  "gen": "MAHcYXr1_UI"
+  "gen": "MAHceP09NY4"
  },
  {
   "key": "g_comptoir",

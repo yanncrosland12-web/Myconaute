@@ -25,7 +25,8 @@ for k in sys.argv[1:]:
     bx0,by0,bx1,by1=bb; ox=x+w*bx0/iw; oy=y+h*by0/ih; ow=w*(bx1-bx0)/iw; oh=h*(by1-by0)/ih
     nh=oh; nw=nh*g.width/g.height
     if nw>ow: nw=ow; nh=nw*g.height/g.width
-    if k in ('s_trappe',): nw,nh=ow,oh   # objet plat au sol : on remplit l'emprise (perspective)
+    if k in ('s_trappe','s_caisse'): nw,nh=ow,oh
+    if k=='s_comptoir': nw=ow; nh=nw*g.height/g.width   # objet plat au sol : on remplit l'emprise (perspective)
     cx=ox+ow/2; bot=oy+oh
     tw=max(8,round(nw*2.2)); th=max(8,round(nh*2.2)); g=g.resize((tw,th),Image.LANCZOS)
     g=g.quantize(colors=160,method=Image.FASTOCTREE,dither=Image.Dither.NONE).convert('RGBA')
