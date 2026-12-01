@@ -140,3 +140,4 @@ g_embleme done (gen MAHca1ttMaY) — lot 17 : 22/23
 g_cheminee done (gen MAHcbM85Vj4) — lot 17 : 23/23 terminé
 - 01/12 : retours Yann « refaire caisse de gros + comptoir ». s_comptoir v2 gen MAHceMGRhxI (comptoir long, balance+pièces recollées depuis l'ancien sprite via lot17/addprops.py). s_caisse remis en todo : regénérer en vraie iso (2 faces latérales, sans texte ni champignon, face gauche lisse pour « GROS ») puis cut17 (remplit l'emprise). Ensuite build 0.9.70 + publication.
 - 01/12 : s_caisse v2 gen MAHceP09NY4 (vraie iso, sans texte) → GROS et champignon alignés. 0.9.70 publiée.
+- 01/12 : lot 18 retouches : forêt/grotte vérifiées en jeu OK ; despeck lierre+chauve-souris (lot18/despeck.py) ; l_lierre agrandi ×1,8 (ADJ build.py) ; chat cuisine sur plan marbre vérifié OK ; 0.9.71.
