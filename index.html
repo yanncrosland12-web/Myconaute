@@ -4568,7 +4568,7 @@ function startTile(a) {
   if (walkable(r, c)) return [r, c];
   let best = null, bd = 1e9;
   const s = SCN[S.loc];
-  for (let i = -1; i < 6; i++) for (let j = -1; j < 6; j++) if (walkable(i, j)) {
+  for (let i = -1; i < 12; i++) for (let j = -1; j < 12; j++) if (walkable(i, j)) {
     const d = Math.hypot(i - a.r, j - a.c);
     if (d < bd) {
       bd = d;
@@ -7675,7 +7675,7 @@ function serveCmd() {
     leave: (k) => customerLeave(a, k)
   }) }]);
 }
-const GAME_VERSION = "0.9.72 test";
+const GAME_VERSION = "0.9.73 test";
 const CAP = { db: null, user: null, comments: null, uid: null, owner: false, ready: false };
 const FB = { rating: 0, cat: "", sent: false };
 const FB_CATS = ["Bug", "Équilibrage", "Idée", "Graphismes", "Autre"];
